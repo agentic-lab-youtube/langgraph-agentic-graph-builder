@@ -1,0 +1,5 @@
+
+{
+  "name": "AI Image Generator Dashboard",
+  "description": "A sleek dashboard application that uses Gemini API to generate images from user-provided text prompts. Features a side-by-side view for input and image output."
+}
